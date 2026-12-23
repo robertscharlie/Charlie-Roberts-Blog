@@ -1,6 +1,8 @@
 ---
-title: "websiteproject"
+title: "Personal Django Website"
+slug: "websiteproject"
 date: 2025-07-18
+weight: 80
 draft: false
 summary: "A personal Django site with a few small apps (accounts, file storage, a to-do list with email reminders, and more), which was self-hosted on a Raspberry Pi at home."
 tags: ["python", "django", "web", "backend", "self-hosted"]
@@ -13,10 +15,10 @@ highlights:
   - "Five small apps: accounts, file storage, to-do, random tools, server diagnostics"
   - "File uploads can be edited and deleted, with validation on what's accepted"
   - "To-do list emails you reminders on a schedule, via a custom management command"
-  - "Hosted it myself on a Raspberry Pi at home"
+  - "Previously self-hosted on a Raspberry Pi at home"
 ---
 
-A personal Django site built around a few small apps: accounts, per-user file storage, a to-do list with scheduled email reminders, a page of random-generator tools, and a staff-only diagnostics page. Hosted on a Raspberry Pi at home.
+A personal Django site built around a few small apps: accounts, per-user file storage, a to-do list with scheduled email reminders, a page of random-generator tools, and a staff-only diagnostics page. I used to self-host it on a Raspberry Pi at home, but it's no longer online.
 
 ![Home page after logging in, listing the apps available on the site](../../images/projects/crobwebsite/home.png)
 
@@ -44,6 +46,6 @@ Configuration (`SECRET_KEY`, `DEBUG`, `ALLOWED_HOSTS`) comes from environment va
 
 **Stack:** Python, Django
 
-**Status:** in progress
+**Status:** in progress, not currently online
 
 **Repo:** [github.com/robertscharlie/WebsiteProject](https://github.com/robertscharlie/WebsiteProject)

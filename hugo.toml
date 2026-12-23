@@ -13,7 +13,7 @@ enableRobotsTXT = true
     noClasses = true
 
 [params]
-  description = "MEng Electrical and Electronics Engineering student at Imperial College London — circuits, software, and side projects."
+  description = "MEng Electrical and Electronic Engineering student at Imperial College London — circuits, software, and side projects."
   author = "Charlie Roberts"
   location = "London, United Kingdom"
   # Add a photo to static/images/, then put its path here, e.g. "images/profile.jpg"

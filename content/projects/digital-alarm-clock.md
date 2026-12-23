@@ -1,6 +1,7 @@
 ---
 title: "Digital Alarm Clock"
 date: 2023-04-01
+weight: 110
 draft: false
 summary: "A 24hr digital alarm clock I designed and built from scratch for a real client brief: a custom-etched PCB, crystal-accurate timekeeping, and a 3D-printed case."
 tags: ["electronics", "pcb", "digital-logic", "cad", "embedded-systems", "product-design"]

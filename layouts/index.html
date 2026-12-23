@@ -7,7 +7,7 @@
         <p class="eyebrow">Selected Work</p>
         <h2 id="projects-heading">Projects</h2>
         <div class="project-list">
-          {{ range $i, $p := (where site.RegularPages "Section" "projects").ByDate.Reverse }}
+          {{ range $i, $p := (where site.RegularPages "Section" "projects").ByWeight }}
           {{ partial "project-row.html" (dict "page" $p "index" (add $i 1)) }}
           {{ end }}
         </div>

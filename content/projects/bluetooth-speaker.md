@@ -2,6 +2,7 @@
 title: "ESP32 Bluetooth Speaker with FFT Spectrum Analyser and OLED"
 slug: "bluetooth-speaker"
 date: 2026-08-30
+weight: 20
 draft: false
 summary: "A Bluetooth speaker built around an ESP32: A2DP audio into a custom amp stage, with a live 16-band FFT spectrum and scrolling track info on an OLED."
 tags: ["electronics", "embedded-systems", "esp32", "arduino", "bluetooth-audio", "dsp"]

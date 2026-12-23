@@ -2,6 +2,7 @@
 title: "Electronic Reaction Time Game"
 slug: "reaction-time-game"
 date: 2022-01-15
+weight: 120
 draft: false
 summary: "A reaction-time game built around LED chasers, with a custom PCB and a 3D-printed triangular enclosure I designed myself."
 tags: ["electronics", "pcb", "cad", "digital-logic"]

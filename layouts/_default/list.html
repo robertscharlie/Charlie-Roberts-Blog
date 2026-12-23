@@ -6,7 +6,7 @@
     </div>
 
     <div class="project-list">
-      {{ range $i, $p := .Pages.ByDate.Reverse }}
+      {{ range $i, $p := .Pages.ByWeight }}
       {{ partial "project-row.html" (dict "page" $p "index" (add $i 1)) }}
       {{ end }}
     </div>

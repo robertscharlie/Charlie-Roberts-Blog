@@ -2,6 +2,7 @@
 title: "ESP32 Vitals Monitor"
 slug: "vitals-monitor"
 date: 2026-09-04
+weight: 40
 draft: false
 summary: "An ESP32 reading heart rate, SpO2, body temperature, and a single-lead ECG, serving its own live dashboard over WiFi from a self-hosted access point; no router, app, or internet connection needed."
 tags: ["electronics", "embedded-systems", "esp32", "arduino", "biosensing", "wifi"]

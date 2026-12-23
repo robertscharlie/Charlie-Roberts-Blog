@@ -197,8 +197,8 @@ h1, h2, h3 {
   font-size: 1.4rem;
 }
 
-.page-content {
-  padding: 2rem 0 0;
+.shell.page-content {
+  padding-top: 2rem;
 }
 
 /* ---------------- Project list ---------------- */

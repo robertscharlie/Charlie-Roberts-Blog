@@ -1,6 +1,7 @@
 ---
 title: "Billiard Club"
 date: 2024-10-22
+weight: 90
 draft: false
 summary: "A full 2D pool game built from scratch in Python, complete with its own physics engine, an AI opponent, and a full menu system."
 tags: ["python", "pygame", "game-dev", "physics-engine", "2d-graphics"]

@@ -1,6 +1,7 @@
 ---
 title: "Circuit Builder"
 date: 2026-08-14
+weight: 60
 draft: false
 summary: "A desktop circuit editor and simulator where users can sketch a schematic, wire it up, and watch it actually work in DC, transient, and frequency response."
 tags: ["python", "pyside6", "electronics", "circuit-simulation", "desktop-app", "gui"]
@@ -10,7 +11,7 @@ category: "Software"
 link: "https://github.com/robertscharlie/Circuit-Builder"
 linkLabel: "Repo"
 highlights:
-  - "Constructed a nodal analysis solver for DC, transient, and AC"
+  - "Nodal analysis solver for DC, transient, and AC"
   - "Live Simulate mode shows the voltage at every terminal, updating as you edit the circuit"
   - "Conduct Frequency response and make Bode plots, for each circuit"
   - "Saves all files in a plain-JSON save format"
@@ -32,15 +33,15 @@ Components (resistor, battery, capacitor, inductor, bulb, switch, and a bare nod
 
 ![The same high-pass filter's phase response, on the Phase tab of the same panel](../../images/projects/circuit-builder/05_frequency_response_highpass_phase.png)
 
-The same panel works just as well on a series RLC circuit, though the result looks nothing like the highpass roll-off above. With the resistor, inductor, and capacitor all in series, the two reactances cancel out exactly at the resonant frequency, so the voltage measured between them collapses to almost nothing right at resonance instead of peaking there. The result is a sharp notch, not a bump, dropping over 140dB before recovering on either side.
+The same panel works just as well on a series RLC circuit, though the result looks nothing like the high-pass roll-off above. With the resistor, inductor, and capacitor all in series, the two reactances cancel out exactly at the resonant frequency, so the voltage measured between them collapses to almost nothing right at resonance instead of peaking there. The result is a sharp notch, not a bump, dropping over 140dB before recovering on either side.
 
 ![Frequency response of a series RLC circuit, showing a sharp resonant notch rather than a peak, where the inductor and capacitor's reactances cancel each other out](../../images/projects/circuit-builder/07_rlc_resonance.png)
 
-Save/open is plain JSON, and a handful of worked examples ship in `example_files/` (RC and RLC circuits, a voltage divider, parallel resistors, and a few basics circuits), so the app doesn't open onto an empty canvas. There's also zoom/pan and a full shortcut reference under Help > Controls (`F1`).
+Save/open is plain JSON, and a handful of worked examples ship in `example_files/` (RC and RLC circuits, a voltage divider, parallel resistors, and a few basic circuits), so the app doesn't open onto an empty canvas. There's also zoom/pan and a full shortcut reference under Help > Controls (`F1`).
 
 ![The Help > Controls reference panel, listing shortcuts for placing components, wiring, moving things, and every right-click menu](../../images/projects/circuit-builder/06_shortcut_reference.png)
 
-Underneath the UI, `core/` is deliberately Qt-free: `circuit_model.py` holds the plain-data circuit representation and JSON save/load, `simulation.py` does DC and transient nodal analysis, and `ac_simulation.py` generalises it to complex-valued nodal analysis for AC: resistors as a real admittance, capacitors as `jwC`, inductors as `1/(jwL)`. No NumPy or SciPy; the linear algebra is hand-written using Python's own `cmath`.
+Underneath the UI, `core/` is deliberately Qt-free: `circuit_model.py` holds the plain-data circuit representation and JSON save/load, `simulation.py` does DC and transient nodal analysis, and `ac_simulation.py` generalises it to complex-valued nodal analysis for AC: resistors as a real admittance, capacitors as `jwC`, inductors as `1/(jwL)`. No NumPy or SciPy; the linear algebra is done in plain Python with `cmath`.
 
 **Testing:** a large set of standalone assertion scripts rather than a pytest suite, covering the solvers, wire splitting/tapping, undo/redo, and UI interactions, runnable together or individually.
 
@@ -53,3 +54,5 @@ Underneath the UI, `core/` is deliberately Qt-free: `circuit_model.py` holds the
 **Status:** in progress
 
 **Repo:** [github.com/robertscharlie/Circuit-Builder](https://github.com/robertscharlie/Circuit-Builder)
+
+**AI use:** this project was made with considerable AI help. I wanted a cool piece of software I could build circuits in.

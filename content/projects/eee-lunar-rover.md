@@ -1,8 +1,9 @@
 ---
 title: "EEE Lunar Rover"
 date: 2026-06-30
+weight: 30
 draft: false
-summary: "A WiFi-controlled rover that drives across a fake lunar surface, tasked to hunt down artificial rocks, and reads their signals and classify rocks."
+summary: "A WiFi-controlled rover that drives across a fake lunar surface, hunts down artificial rocks, and reads their signals to classify them."
 tags: ["electronics", "pcb", "analogue-electronics", "embedded-systems", "arduino", "wifi", "cad"]
 math: false
 image: "images/projects/eee-lunar-rover/final-rover.jpg"
@@ -10,8 +11,8 @@ category: "Electronics"
 highlights:
   - "Awarded Best First Year Project 2026 at Imperial College London"
   - "Designed, tested, and debugged the infrared and magnetic circuits, and soldered three of the four sensor boards"
-  - "Built a separate analogue circuits for each of the four sensors, then combined them onto one PCB"
-  - "3D printed chassis with ackermann steering and attached the flags of the nationalities in the team"
+  - "Built separate analogue circuits for each of the four sensors, then designed a combined PCB"
+  - "3D printed chassis with Ackermann steering and attached the flags of the nationalities in the team"
   - "Controlled and monitored live from a browser over WiFi"
 ---
 
@@ -68,7 +69,7 @@ All four circuits were laid out together as a two-layer board in KiCad 10, each 
 
 ![3D-rendered view of the designed sensor PCB, showing seven socketed op-amp ICs, screw terminals along every edge, and passive components routed across two joined boards](../../images/projects/eee-lunar-rover/sensor-pcb-3d.png)
 
-It wasn't ordered and populated in time, though: each sensor circuit needed several more rounds of iteration than expected, especially infrared, once early testing showed how much weaker the signal was once it had to pass through the rock instead of open air, and a board on order can't be re-valued the way a breadboard or Veroboard can. The rover that actually shipped ran each circuit soldered onto its own Veroboard module instead, a compromise between permanent breadboard and a fabricated board we couldn't iterate on.
+For the finished rover we went with Veroboard instead, with each sensor circuit soldered onto its own module, because it was easier. Each circuit went through several rounds of iteration, especially infrared, once early testing showed how much weaker the signal was after passing through the rock instead of open air, and component values are much quicker to change on Veroboard than on a PCB.
 
 ## Chassis and drivetrain
 

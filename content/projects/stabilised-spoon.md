@@ -2,6 +2,7 @@
 title: "ESP32 Stabilised Spoon for Parkinson's Disease"
 slug: "stabilised-spoon"
 date: 2026-08-31
+weight: 10
 draft: false
 summary: "A self-levelling spoon for hand tremor: an ESP32 fuses MPU6050 accelerometer and gyro data to hold the spoon head level with two servos, correcting roll and pitch in real time."
 tags: ["electronics", "embedded-systems", "esp32", "arduino", "sensor-fusion", "assistive-tech"]
@@ -17,7 +18,7 @@ highlights:
   - "Boot-time auto-calibration zeroes out mounting offset in about a second"
 ---
 
-An ESP32-based self-levelling spoon that counteracts hand tremor (Parkinson's / essential tremor) using IMU sensor fusion and two servos correcting roll and pitch in real time. Stabilising utensils already exist for this; this project isn't a new invention, just an exercise in how quickly a working prototype could be built from parts already on hand. **Prototype only, not a certified or clinically validated assistive device.**
+An ESP32-based self-levelling spoon that counteracts hand tremor (Parkinson's / essential tremor) using IMU sensor fusion and two servos correcting roll and pitch in real time. Stabilising utensils already exist for this; this project isn't a new invention, just an exercise in how quickly a working prototype could be built from parts already on hand. I also worked with an Imperial medical student to learn how tremor presents clinically and what the spoon needs to correct. **Prototype only, not a certified or clinically validated assistive device.**
 
 {{< video src="videos/projects/stabilised-spoon/demo.mp4" caption="Demo: levelling on keeps a scoop of rice level while the handle is waved around; letting go spills it immediately" >}}
 

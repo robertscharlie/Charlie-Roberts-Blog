@@ -2,8 +2,9 @@
 title: "UART Transceiver in Verilog"
 slug: "uart-transceiver"
 date: 2026-10-05
+weight: 50
 draft: false
-summary: "A UART transmitter and receiver (8N1) written from scratch in Verilog, built from counters, shift registers and state machines, and verified with a self-checking loopback testbench in Icarus Verilog."
+summary: "A UART transmitter and receiver (8N1) written in Verilog, built from counters, shift registers and state machines, and verified with a self-checking loopback testbench in Icarus Verilog."
 tags: ["electronics", "digital-logic", "verilog", "rtl-design", "simulation"]
 math: false
 image: "images/projects/uart-transceiver/frame-waveform.png"
@@ -21,9 +22,7 @@ A UART transmitter and receiver written in Verilog, verified in simulation with 
 
 The link uses 8N1 framing: the line idles high, then each byte goes out as a low start bit, 8 data bits LSB first, and a high stop bit. With no clock shared between the two ends, the receiver has to work out the bit timing from the line itself.
 
-![Timing diagram of one UART frame for 0x55, showing the serial line, receiver state, oversample counter and data_valid](../../images/projects/uart-transceiver/frame-waveform.png)
-
-One frame for `0x55`, plotted from the testbench's waveform dump. The orange dots are where the receiver samples the line, at count 7 of its 0–15 oversample counter, right in the middle of each bit.
+The timing diagram at the top of the page shows one frame for `0x55`, plotted from the testbench's waveform dump. The orange dots are where the receiver samples the line, at count 7 of its 0–15 oversample counter, right in the middle of each bit.
 
 ## Modules
 
@@ -100,7 +99,7 @@ Sent: 13  Received: 13  Errors: 0
 RESULT: ALL TESTS PASSED
 ```
 
-The testbench also dumps a VCD, which is where the timing diagram above comes from, and can be opened in GTKWave with `make wave`.
+The testbench also dumps a VCD, which is where that timing diagram comes from, and can be opened in GTKWave with `make wave`.
 
 ## Limitations
 
@@ -113,3 +112,5 @@ Both ends of the loopback share one clock, so the testbench doesn't cover a cloc
 **Status:** complete (simulation only)
 
 **Repo:** [github.com/robertscharlie/UART-Transceiver](https://github.com/robertscharlie/UART-Transceiver)
+
+**AI use:** this project was made with AI assistance, but I understood everything in it, and it taught me a lot about Verilog.
